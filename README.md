@@ -1,7 +1,7 @@
 # ocr-proofkit
 
 [![CI](https://github.com/just-sree/ocr-proofkit/actions/workflows/ci.yml/badge.svg)](https://github.com/just-sree/ocr-proofkit/actions/workflows/ci.yml)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](https://opensource.org/licenses/LICENSE-2.0)
 
 A lightweight library and validation tool for OCR quality assessment, text correction, and transcription checking.
 
@@ -11,4 +11,4 @@ A lightweight library and validation tool for OCR quality assessment, text corre
 
 ## License
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+This project is licensed under the Apache License, Version 2.0 - see the [LICENSE](LICENSE) file for details.
