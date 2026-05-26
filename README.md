@@ -12,3 +12,9 @@ A lightweight library and validation tool for OCR quality assessment, text corre
 ## License
 
 This project is licensed under the Apache License, Version 2.0 - see the [LICENSE](LICENSE) file for details.
+
+## Documentation
+
+- [Functional Requirements Document](docs/FRD.md)
+- [Technical Design Document](docs/TDD.md)
+
